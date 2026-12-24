@@ -1,0 +1,1854 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asher Huddlestone Dunn — Archivo documental (1903–1980)</title>
+  <meta name="description" content="Archivo documental histórico de Asher Huddlestone Dunn y su entorno directo en fuentes primarias públicas (1903–1980): Zaragoza, Barcelona, Lloret de Mar y archivos británicos.">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #eeeae0;
+      --ink: #181c22;
+      --ink-muted: #525a66;
+      --blue: #1a355b;
+      --blue-hover: #122644;
+      --blue-soft: #e8eef6;
+      --accent: #9b6b1d;
+      --accent-soft: #f7efe0;
+      --border: #ded8cb;
+      --radius: 10px;
+      --shadow: 0 1px 3px rgba(24, 28, 34, 0.06), 0 4px 14px rgba(24, 28, 34, 0.04);
+      --serif: Georgia, "Times New Roman", Times, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Top sticky navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 244, 239, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .topbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .brand span {
+      color: var(--accent);
+      font-weight: 400;
+      font-family: var(--sans);
+      font-size: 12px;
+      margin-left: 6px;
+    }
+    .nav-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .nav-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .nav-pill {
+      flex: 0 0 auto;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .nav-pill:hover, .nav-pill.active {
+      background: var(--blue);
+      color: #fff;
+      border-color: var(--blue);
+      text-decoration: none;
+    }
+    .nav-pill.accent-pill {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-color: #c5d4e8;
+      font-weight: 600;
+    }
+    .nav-pill.accent-pill:hover {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    /* Masthead */
+    .masthead {
+      padding: 12px 0 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+    .masthead h1 {
+      font-family: var(--serif);
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.15;
+      margin: 0 0 12px;
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .masthead-lead {
+      font-size: 15.5px;
+      color: var(--ink-muted);
+      max-width: 74ch;
+      margin: 0 0 20px;
+    }
+
+    .facts-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+    .fact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+    .fact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 3px;
+    }
+    .fact-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .fact-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Assistant Panel */
+    .assistant-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 36px;
+      overflow: hidden;
+      scroll-margin-top: 96px;
+    }
+    .assistant-header {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+      background: #fbfaf7;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .assistant-header h2 {
+      font-family: var(--serif);
+      font-size: 20px;
+      margin: 0;
+      color: var(--blue);
+    }
+    .assistant-header p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .assistant-body {
+      padding: 16px 18px 18px;
+    }
+    .quick-prompts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+    .quick-btn {
+      font-family: var(--sans);
+      font-size: 12.5px;
+      color: var(--blue);
+      background: var(--blue-soft);
+      border: 1px solid #cedbeb;
+      border-radius: 999px;
+      padding: 6px 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: background 0.15s, color 0.15s;
+    }
+    .quick-btn:hover {
+      background: var(--blue);
+      color: #fff;
+      border-color: var(--blue);
+    }
+    .chat-log {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 420px;
+      overflow-y: auto;
+      margin-bottom: 14px;
+      padding-right: 4px;
+    }
+    .chat-log:empty {
+      display: none;
+    }
+    .msg {
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .msg-user {
+      align-self: flex-end;
+      background: var(--blue);
+      color: #fff;
+      max-width: 88%;
+      border-bottom-right-radius: 3px;
+    }
+    .msg-bot {
+      align-self: flex-start;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      width: 100%;
+      border-bottom-left-radius: 3px;
+    }
+    .msg-bot p {
+      margin: 0 0 8px;
+    }
+    .msg-bot p:last-child {
+      margin-bottom: 0;
+    }
+    .msg-bot ul {
+      margin: 6px 0 8px;
+      padding-left: 18px;
+    }
+    .msg-bot li {
+      margin-bottom: 5px;
+    }
+    .chat-doc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    .doc-jump-btn {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue);
+      background: var(--surface);
+      border: 1px solid #b9cbe2;
+      border-radius: 6px;
+      padding: 5px 10px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .doc-jump-btn:hover {
+      background: var(--blue);
+      color: #fff;
+      border-color: var(--blue);
+    }
+    .chat-form {
+      display: flex;
+      gap: 8px;
+    }
+    .chat-input {
+      flex: 1 1 auto;
+      min-width: 0;
+      font-family: var(--sans);
+      font-size: 15px;
+      padding: 11px 14px;
+      border: 1px solid #c9c1b2;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+    }
+    .chat-input:focus {
+      outline: 2px solid var(--blue);
+      outline-offset: -1px;
+      border-color: var(--blue);
+    }
+    .chat-submit {
+      flex: 0 0 auto;
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 0 18px;
+      border: none;
+      border-radius: 8px;
+      background: var(--blue);
+      color: #fff;
+      cursor: pointer;
+    }
+    .chat-submit:hover {
+      background: var(--blue-hover);
+    }
+
+    /* Dossier sections */
+    .dossier {
+      margin-bottom: 44px;
+      scroll-margin-top: 96px;
+    }
+    .dossier-header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .dossier-meta {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .dossier-header h2 {
+      font-family: var(--serif);
+      font-size: clamp(22px, 3.6vw, 28px);
+      line-height: 1.2;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+    .dossier-intro {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin: 0;
+      max-width: 78ch;
+    }
+
+    .tag-hipotesis {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #e4cca0;
+      border-radius: 4px;
+      padding: 1px 6px;
+      vertical-align: middle;
+    }
+
+    .note-box {
+      background: var(--surface);
+      border-left: 3px solid var(--blue);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 0 8px 8px 0;
+      padding: 12px 15px;
+      margin: 14px 0 18px;
+      font-size: 13.8px;
+    }
+    .note-box strong {
+      color: var(--ink);
+    }
+
+    /* Data table (salary & chronology) */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin: 14px 0 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: #fbfaf7;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    tr.highlight-row {
+      background: var(--blue-soft);
+      font-weight: 600;
+    }
+    .mono {
+      font-family: var(--mono);
+      font-size: 12.5px;
+    }
+
+    /* Document card grid */
+    .doc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 680px) {
+      .doc-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (min-width: 1000px) {
+      .doc-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .doc-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(24, 28, 34, 0.08);
+    }
+    .doc-thumb-btn {
+      display: block;
+      width: 100%;
+      padding: 0;
+      margin: 0;
+      border: none;
+      background: #e5e0d4;
+      cursor: pointer;
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+    .doc-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+    .doc-card:hover .doc-thumb-btn img {
+      transform: scale(1.02);
+    }
+    .doc-zoom-badge {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(24, 28, 34, 0.78);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .doc-content {
+      padding: 14px 15px 15px;
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      gap: 7px;
+    }
+    .doc-date {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .doc-title {
+      font-family: var(--serif);
+      font-size: 16px;
+      line-height: 1.3;
+      margin: 0;
+      color: var(--ink);
+    }
+    .doc-source {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .doc-look {
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--bg);
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-top: 2px;
+    }
+    .doc-look strong {
+      color: var(--blue);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .doc-quote {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 12.8px;
+      color: #2f3640;
+      border-left: 2px solid var(--accent);
+      padding-left: 9px;
+      margin: 2px 0 0;
+    }
+    .doc-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid #efeae0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .btn-open-img {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue);
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+    .btn-open-img:hover {
+      text-decoration: underline;
+    }
+    .ext-link {
+      font-size: 12px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    .ext-link:hover {
+      color: var(--blue);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(16, 20, 26, 0.94);
+      display: none;
+      flex-direction: column;
+      color: #f4f2ed;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lb-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      gap: 12px;
+    }
+    .lb-counter {
+      font-size: 13px;
+      color: #c7cdd6;
+      font-family: var(--mono);
+    }
+    .lb-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-family: var(--sans);
+      cursor: pointer;
+    }
+    .lb-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .lb-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 12px 48px;
+      overflow: auto;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+      background: #fff;
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(24, 28, 34, 0.72);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      width: 40px;
+      height: 48px;
+      border-radius: 8px;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-nav:hover {
+      background: var(--blue);
+    }
+    .lb-prev { left: 8px; }
+    .lb-next { right: 8px; }
+
+    .lb-caption {
+      background: #14181f;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 18px;
+      max-height: 36vh;
+      overflow-y: auto;
+    }
+    .lb-caption-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .lb-cap-date {
+      font-size: 11.5px;
+      color: #dfba72;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+    .lb-cap-title {
+      font-family: var(--serif);
+      font-size: 17px;
+      margin: 3px 0 6px;
+      color: #fff;
+    }
+    .lb-cap-look {
+      font-size: 13.5px;
+      color: #dde2ea;
+      margin: 0 0 6px;
+    }
+    .lb-cap-quote {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 13px;
+      color: #bfc7d4;
+      border-left: 2px solid #dfba72;
+      padding-left: 10px;
+      margin: 6px 0 8px;
+    }
+    .lb-cap-source {
+      font-size: 12.5px;
+      color: #9ba6b7;
+    }
+    .lb-cap-source a {
+      color: #8ab4f8;
+      margin-left: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .lb-stage {
+        padding: 8px;
+      }
+      .lb-nav {
+        width: 34px;
+        height: 42px;
+        font-size: 17px;
+      }
+      .chat-form {
+        flex-direction: column;
+      }
+      .chat-submit {
+        padding: 11px 16px;
+      }
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 16px 40px;
+      max-width: 1120px;
+      margin: 0 auto;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-row">
+      <div class="brand">Asher Huddlestone Dunn <span>1903–1980</span></div>
+      <a class="nav-pill accent-pill" href="#asistente">Consultar asistente</a>
+    </div>
+    <nav class="nav-scroll" aria-label="Secciones del archivo">
+      <a class="nav-pill" href="#seguros">Seguros (1903–1909)</a>
+      <a class="nav-pill" href="#consulado">Consulado (1903–1928)</a>
+      <a class="nav-pill" href="#futbol">Zaragoza F.C. (1903–1904)</a>
+      <a class="nav-pill" href="#social">Vida social (1904)</a>
+      <a class="nav-pill" href="#barcelona">Barcelona (1910–1938)</a>
+      <a class="nav-pill" href="#lloret">Lloret de Mar (1942–1959)</a>
+      <a class="nav-pill" href="#carmen">Carmen (1923–1980)</a>
+      <a class="nav-pill" href="#cronologia">Cronología</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="masthead">
+    <p class="eyebrow">Archivo documental de fuentes primarias públicas</p>
+    <h1>Asher Huddlestone Dunn</h1>
+    <p class="masthead-lead">
+      Reconstrucción documental basada exclusivamente en registros oficiales, prensa histórica digitalizada y archivos públicos de España y Reino Unido (1903–1980). Cada documento incluye referencia verificada, indicación de lectura y enlace directo a la fuente primaria.
+    </p>
+    <div class="facts-strip">
+      <div class="fact-box">
+        <div class="fact-label">Identidad registrada</div>
+        <div class="fact-val">Asher Huddlestone Dunn</div>
+        <div class="fact-sub">Nacionalidad inglesa (<em>Gaceta de la República</em>, 22/05/1938)</div>
+      </div>
+      <div class="fact-box">
+        <div class="fact-label">Zaragoza (1903–1904)</div>
+        <div class="fact-val">Alfonso I, 19, 2.º</div>
+        <div class="fact-sub">Inspector de La Gresham, delegado de La Unión Suiza, Vicecónsul británico y tesorero del Zaragoza F.C.</div>
+      </div>
+      <div class="fact-box">
+        <div class="fact-label">Barcelona (1929–1938)</div>
+        <div class="fact-val">Comerciante · Trefilería Barcelonesa</div>
+        <div class="fact-sub">9.599,20 ptas./año (184,60 ptas./sem.) en mayo de 1938</div>
+      </div>
+      <div class="fact-box">
+        <div class="fact-label">Defunción documentada</div>
+        <div class="fact-val">Mayo 1938 – Oct. 1952</div>
+        <div class="fact-sub">Clara Mengual: fallecida antes del 16/08/1942 (<em>Full Parroquial</em>, Lloret de Mar)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Archival Assistant -->
+  <section class="assistant-section" id="asistente">
+    <div class="assistant-header">
+      <h2>Asistente del archivo</h2>
+      <p>Consulta fechas, rangos de años, empresas, periódicos o personas (100 % local, sin conexión externa)</p>
+    </div>
+    <div class="assistant-body">
+      <div class="quick-prompts" aria-label="Preguntas frecuentes">
+        <button type="button" class="quick-btn" data-q="¿Qué hizo Asher de 1903 a 1905?">¿Qué hizo Asher de 1903 a 1905?</button>
+        <button type="button" class="quick-btn" data-q="¿Dónde encuentro el artículo del Zaragoza F.C.?">¿Dónde está el artículo del Zaragoza F.C.?</button>
+        <button type="button" class="quick-btn" data-q="¿Cuánto cobraba en Trefilería Barcelonesa?">¿Cuánto cobraba en Trefilería Barcelonesa?</button>
+        <button type="button" class="quick-btn" data-q="¿Quién era Guillermo E. Dunn?">¿Quién era Guillermo E. Dunn?</button>
+        <button type="button" class="quick-btn" data-q="¿Dónde vivía en Zaragoza?">¿Dónde vivía en Zaragoza?</button>
+        <button type="button" class="quick-btn" data-q="¿Cuándo murieron Asher y Clara Mengual?">¿Cuándo murieron Asher y Clara Mengual?</button>
+      </div>
+      <div class="chat-log" id="chatLog" aria-live="polite"></div>
+      <form class="chat-form" id="chatForm">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Escribe tu pregunta (ej.: ¿qué pasó en 1938?, ¿quién era Carmen?, Tiro Nacional...)" autocomplete="off">
+        <button type="submit" class="chat-submit">Consultar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Dossiers rendered cleanly from structured dataset -->
+  <div id="dossiersRoot"></div>
+
+  <!-- Chronology -->
+  <section class="dossier" id="cronologia">
+    <div class="dossier-header">
+      <div class="dossier-meta">Índice cronológico</div>
+      <h2>Cronología verificada (1903–1980)</h2>
+      <p class="dossier-intro">Relación ordenada de fechas confirmadas en fuentes primarias. Pulsa «Ver» para abrir la captura correspondiente en el visor.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:130px;">Fecha</th>
+            <th>Hecho documentado</th>
+            <th style="width:210px;">Fuente primaria</th>
+            <th style="width:74px;">Captura</th>
+          </tr>
+        </thead>
+        <tbody id="chronoBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>
+    <strong>Fuentes primarias consultadas:</strong> Hemeroteca Municipal de Zaragoza (<em>Diario de Zaragoza</em>, <em>Heraldo de Aragón</em>, <em>Diario de Avisos de Zaragoza</em>, <em>El Progreso</em>, <em>El Mercantil de Aragón</em>), Agencia Estatal BOE (<em>Gaceta de Madrid</em>, <em>Gaceta de la República</em>, <em>BOE</em>), Biblioteca Virtual de Prensa Histórica (MCU), Arxiu General de la Diputació de Barcelona, Servei d'Arxiu Municipal de Lloret de Mar (Pandora), <em>The Foreign Office List</em> (Archive.org), The National Archives (Kew) y Wikimedia Commons (fotografías históricas en Dominio Público / CC BY-SA).
+  </p>
+  <p>
+    Solo registros históricos públicos comprendidos entre 1903 y 1980. Las inferencias históricas no cerradas por partida registral directa figuran etiquetadas como <span class="tag-hipotesis">Hipótesis</span>.
+  </p>
+</footer>
+
+<!-- Lightbox Viewer -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de documento">
+  <div class="lb-top">
+    <div class="lb-counter" id="lbCounter">1 / 43</div>
+    <div class="lb-actions">
+      <button type="button" class="lb-btn" id="lbClose" aria-label="Cerrar visor">Cerrar (Esc)</button>
+    </div>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior">&#8592;</button>
+    <img id="lbImg" src="" alt="">
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Siguiente">&#8594;</button>
+  </div>
+  <div class="lb-caption">
+    <div class="lb-caption-inner">
+      <div class="lb-cap-date" id="lbDate"></div>
+      <div class="lb-cap-title" id="lbTitle"></div>
+      <p class="lb-cap-look" id="lbLook"></p>
+      <blockquote class="lb-cap-quote" id="lbQuote"></blockquote>
+      <div class="lb-cap-source" id="lbSource"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const DOSSIERS = [
+  {
+    id: 'seguros',
+    eyebrow: 'Dossier 01 · Zaragoza y Madrid · 1903–1909',
+    title: 'Seguros: La Gresham, La Unión Suiza y Guillermo E. Dunn',
+    intro: 'La actividad profesional documentada de Asher Huddlestone en Zaragoza comenzó entre el 19 y el 26 de marzo de 1903 como inspector provincial de la aseguradora británica La Gresham (con oficinas regionales en Plaza de Cataluña, 9, Barcelona) y se amplió en julio de 1903 con la delegación provincial de La Unión Suiza (Seguro de cristales).',
+    extraHtml: `
+      <div class="note-box">
+        <strong>Ventana exacta de llegada a Zaragoza (19–26 de marzo de 1903):</strong> Hasta el 19/03/1903 el anuncio de <em>La Gresham</em> en <em>Diario de Zaragoza</em> no incluía inspector en la ciudad; el 26/03/1903 el mismo bloque tipográfico incorporó por primera vez a «Mr. Asher Huddlestone». En <strong>Alfonso I, 19</strong> compartía edificio con el dentista francés <strong>Mr. Lacarelle</strong> (piso principal) y la casa fotográfica <em>PHOTOS</em> (entresuelo).<br>
+        <strong>Nexo Dunn — La Gresham:</strong> Entre 1894 y 1907 los balances oficiales españoles de <em>La Gresham</em> (Madrid, Alcalá 23) fueron firmados por <strong>Guillermo E. Dunn</strong> (<em>G. E. Dunn</em>). <span class="tag-hipotesis">Hipótesis</span> Posible tío o pariente materno de Asher Huddlestone Dunn (verificable en The London Archives, <span class="mono">GB 0074 CLC/B/144-10</span>).
+      </div>
+    `
+  },
+  {
+    id: 'consulado',
+    eyebrow: 'Dossier 02 · Foreign Office y Ministerio de Estado · 1903–1928',
+    title: 'Carrera consular británica: Zaragoza y Distrito de Barcelona',
+    intro: 'Asher Huddlestone fue el primer Vicecónsul británico oficial en Zaragoza (cargo honorario no remunerado), adscrito al Distrito Consular de Barcelona bajo el Cónsul General J. F. Roberts. Ejerció del 6 de julio de 1903 al 1 de noviembre de 1904, fecha de su dimisión, y siguió inscrito en The Foreign Office List como oficial retirado hasta 1928 sin registrar segundos nombramientos.',
+    extraHtml: `
+      <div class="note-box">
+        <strong>Corrección documental:</strong> Los volúmenes de <em>The Foreign Office List</em> (1900–1905) confirman que no existía Viceconsulado británico en Zaragoza antes del 6 de julio de 1903 y que Hugo Sheridan (profesor de inglés) nunca ocupó el cargo. Su sucesor fue <strong>Enrique Miret</strong> (nombrado el 10/12/1904; puesto cerrado el 25/02/1914).
+      </div>
+    `
+  },
+  {
+    id: 'futbol',
+    eyebrow: 'Dossier 03 · Deporte en Zaragoza · 1903–1904',
+    title: 'Primer Zaragoza Foot-Ball Club',
+    intro: 'En noviembre de 1903 participó en la fundación del primer Zaragoza Foot-Ball Club, siendo elegido tesorero tanto en la junta fundacional (18/11/1903) como en la renovación presidida por el Conde de Sobradiel (17/01/1904).',
+    extraHtml: `
+      <div class="note-box">
+        <strong>Disolución y liquidación (abril–mayo de 1904):</strong> Tras la última asamblea del 16/04/1904, el club subastó sus balones y porterías en <em>The Alge School</em> (Mártires, 9) el 26/04/1904 (<em>Heraldo de Aragón</em> y <em>Diario de Avisos</em>, 26/04/1904, p. 2) y entregó el saldo restante de <strong>58,55 pesetas</strong> al Asilo de Santo Dominguito de Val el 10/05/1904 (<em>Diario de Avisos</em>, 10/05/1904, p. 2). No se conservan fotografías originales del club de 1903–1904.
+      </div>
+    `
+  },
+  {
+    id: 'social',
+    eyebrow: 'Dossier 04 · Crónica local · 1904',
+    title: 'Vida social y crónica en Zaragoza (1904)',
+    intro: 'Tres crónicas de prensa de julio a septiembre de 1904 documentan su participación en el Tiro Nacional, su presencia en la mesa presidencial del banquete del 14 de Julio y la estancia de su esposa en la capital aragonesa semanas antes de su dimisión consular.',
+    extraHtml: ''
+  },
+  {
+    id: 'barcelona',
+    eyebrow: 'Dossier 05 · Barcelona · 1910–1938',
+    title: 'Barcelona: escenarios, boda de 1929 y Trefilería Barcelonesa',
+    intro: 'Tras su dimisión en Zaragoza (01/11/1904), la familia consolidó su residencia en Barcelona (hipótesis de traslado a finales de 1904 o 1905). En abril de 1929 es citado como «acomodado comerciante residente en la capital» y en mayo de 1938 figura como empleado en Trefilería Barcelonesa, I. O. C. (denominación colectivizada de Industrias Rivière, S. A., oficinas en Ronda de Sant Pere, 58 y fábrica en Poblenou).',
+    extraHtml: `
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Trabajador extranjero (Trefilería Barcelonesa, 1938)</th>
+              <th>Nacionalidad</th>
+              <th>Categoría</th>
+              <th>Salario anual</th>
+              <th>Equivalente semanal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td>Asher Huddlestone Dunn</td>
+              <td>Inglés</td>
+              <td>Empleado</td>
+              <td>9.599,20 ptas.</td>
+              <td>184,60 ptas./sem. (~£90,56/año)</td>
+            </tr>
+            <tr>
+              <td>Roberto Iglesias Lefranc</td>
+              <td>Francés</td>
+              <td>Empleado</td>
+              <td>7.280,00 ptas.</td>
+              <td>140,00 ptas./sem.</td>
+            </tr>
+            <tr>
+              <td>Fernando Ruvira Barrera</td>
+              <td>Cubano</td>
+              <td>Dependiente</td>
+              <td>6.240,00 ptas.</td>
+              <td>120,00 ptas./sem.</td>
+            </tr>
+            <tr>
+              <td>Liberale Tonelli Mazzei (<em>Gaceta</em> 01/07/1938)</td>
+              <td>Italiano</td>
+              <td>Peón</td>
+              <td>5.720,00 ptas.</td>
+              <td>110,00 ptas./sem.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box">
+        <strong>Comparativa salarial verificada (<em>Gaceta de la República</em>, 22/05/1938, pp. 992–993):</strong> Con 9.599,20 ptas./año (52 semanas exactas a 184,60 ptas.), Asher era el trabajador extranjero mejor pagado de <em>Trefilería Barcelonesa</em> (+31,9 % sobre el otro empleado francés y +67,8 % sobre el peón italiano). Al cambio oficial publicado ese mismo día (106 ptas./£ venta), equivalía a £90,56 anuales.
+      </div>
+    `
+  },
+  {
+    id: 'lloret',
+    eyebrow: 'Dossier 06 · Arxiu Municipal de Lloret de Mar · 1942–1959',
+    title: 'Sufragios en Lloret de Mar: Clara Mengual, Asher y Juan-Enrique',
+    intro: 'La serie completa del Full Parroquial de Lloret de Mar (1942–1959) acota las fechas de fallecimiento de Clara Mengual (antes del 16/08/1942) y de Asher Huddlestone Dunn (entre mayo de 1938 y el 26/10/1952), y documenta además a Juan-Enrique Huddlestone (fallecido antes de junio de 1957).',
+    extraHtml: `
+      <div class="note-box">
+        <strong>Horquillas confirmadas e hipótesis de defunción:</strong> Clara Mengual aparece ya como difunta el 16/08/1942 (y de nuevo en 1946 y 06/08/1950 como «Clara Mengual de Huddeestone», sin mención a Asher como difunto). La primera misa de sufragio por Asher consta el <strong>26/10/1952</strong> (para el 01/11/1952, «pro Asher Hddletone»), acotando su fallecimiento a <strong>mayo de 1938 – octubre de 1952</strong> (<span class="tag-hipotesis">Hipótesis</span> prioritaria: agosto 1950 – octubre 1952). No existe testamento en el <em>HMCTS Probate Calendar</em> británico (1938–1960).<br>
+        <strong>Juan-Enrique Huddlestone:</strong> Documentado en dos sufragios consecutivos (02 y 09/06/1957, pp. 88 y 92) junto a Clara Mengual. <span class="tag-hipotesis">Hipótesis</span> Posible hijo varón de Asher y Clara fallecido antes de junio de 1957.
+      </div>
+    `
+  },
+  {
+    id: 'carmen',
+    eyebrow: 'Dossier 07 · Badalona y Barcelona · 1923–1980',
+    title: 'Carmen Huddlestone Mengual: profesora de inglés',
+    intro: 'La hija mayor de Asher Huddlestone y Clara Mengual (~1893/1894 – Barcelona, 09/11/1980) ejerció la enseñanza del inglés durante más de cuatro décadas en Badalona y Barcelona, desde la Escola Municipal d\'Arts i Oficis de Badalona (1923–1924) hasta su habilitación ministerial para Enseñanza Media (1964).',
+    extraHtml: `
+      <div class="note-box">
+        <strong>Otros registros públicos confirmados de Carmen Huddlestone Mengual:</strong> Suscriptora y donante (5 ptas.) en la revista <em>Fontilles</em> (octubre de 1926, p. 189); convocada con el n.º 17 en la relación de <em>Aspirantes de Inglés</em> para examen en el Instituto «San Isidro» de Madrid (<em>BOE</em>, 26/03/1964, p. 3937, <span class="mono">BOE-A-1964-4945</span>); fallecida en Barcelona el 9 de noviembre de 1980 a los 86 años, constando en su esquela la Medalla de Plata del Mérito al Trabajo (<em>La Vanguardia</em>, 11/11/1980, p. 36).
+      </div>
+    `
+  }
+];
+
+const DOCUMENTS = [
+  // Dossier 1: Seguros
+  {
+    id: 'd01', dossier: 'seguros', year: 1903, date: '19 marzo 1903',
+    title: 'La Gresham en Zaragoza — aún sin inspector local',
+    source: 'Diario de Zaragoza, 19/03/1903, p. 4 (HMZ)',
+    img: 'img/01_1903-03-19_gresham_sin_inspector.jpg',
+    look: 'En la parte inferior del anuncio figuran únicamente Madrid (Alcalá, 23) y Barcelona (9, Plaza de Cataluña). Todavía no aparece ningún inspector en Zaragoza.',
+    quote: '«Sucursal española: Alcalá, 23, Madrid. Oficinas para Cataluña, Aragón, Valencia y Baleares: 9, Plaza de Cataluña, 9.—Barcelona.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0013/HMZ_P0013_1903-03-19/HMZ_P0013_1903-03-19_0004.tif',
+    keywords: 'gresham llegada zaragoza 1903 marzo anuncio sin inspector diario de zaragoza'
+  },
+  {
+    id: 'd02', dossier: 'seguros', year: 1903, date: '26 marzo 1903',
+    title: 'Primera aparición de Asher Huddlestone en España',
+    source: 'Diario de Zaragoza, 26/03/1903, p. 4 (HMZ)',
+    img: 'img/02_1903-03-26_gresham_primer_anuncio.jpg',
+    look: 'Siete días después del anuncio anterior, la última línea del mismo recuadro incorpora por primera vez el nombre «Mr. Asher Huddlestone» como inspector provincial.',
+    quote: '«Inspector en la provincia: Mr. Asher Huddlestone.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0013/HMZ_P0013_1903-03-26/HMZ_P0013_1903-03-26_0004.tif',
+    keywords: 'primera aparicion llegada zaragoza 1903 marzo gresham inspector diario de zaragoza'
+  },
+  {
+    id: 'd03', dossier: 'seguros', year: 1903, date: '14 abril 1903',
+    title: 'Anuncio ilustrado de La Gresham en Heraldo de Aragón',
+    source: 'Heraldo de Aragón, 14/04/1903, p. 4 (HMZ)',
+    img: 'img/03_1903-04-14_heraldo_gresham.jpg',
+    look: 'Anuncio de la compañía inglesa de seguros sobre la vida (Londres, 1848) vinculando la oficina regional de Plaza de Cataluña, 9 (Barcelona) con el inspector en Zaragoza.',
+    quote: '«LA GRESHAM. Compañía Inglesa de Seguros sobre la VIDA Y RENTAS VITALICIAS [...] Inspector en la provincia: Mr. ASHER HUDDLESTONE.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0178/HMZ_P0178_1903-04-14/HMZ_P0178_1903-04-14_0004.tif',
+    keywords: 'heraldo de aragon gresham seguros vida plaza cataluna 9 1903 abril'
+  },
+  {
+    id: 'd04', dossier: 'seguros', year: 1903, date: '29 julio 1903',
+    title: 'Nombramiento como delegado de La Unión Suiza',
+    source: 'Heraldo de Aragón, 29/07/1903, p. 5 (HMZ)',
+    img: 'img/04_1903-07-29_union_suiza_delegado.jpg',
+    look: 'Nota en la sección «Noticias» sobre la visita de D. J. Juan Lubat (Barcelona), administrador general de La Unión Suiza, nombrando delegado en Zaragoza a Asher Huddlestone (errata «79» por «19» en Alfonso I).',
+    quote: '«...administrador general de la Unión Suiza en España, quien ha nombrado delegado para Zaragoza y su provincia á Mr. Asher Huddlestone, calle D. Alfonso I, 79 [sic por 19].»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0178/HMZ_P0178_1903-07-29/HMZ_P0178_1903-07-29_0005.tif',
+    keywords: 'union suiza lubat delegado seguros cristales alfonso i 19 1903 julio heraldo de aragon'
+  },
+  {
+    id: 'd05', dossier: 'seguros', year: 1903, date: '27 agosto 1903',
+    title: 'Dirección exacta en Zaragoza: Alfonso I, 19, 2.º',
+    source: 'Heraldo de Aragón, 27/08/1903, p. 8 (HMZ)',
+    img: 'img/05_1903-08-27_alfonso_i_19_despacho.jpg',
+    look: 'En el pie del anuncio aparece el domicilio y despacho exacto de Asher en Zaragoza: «Alfonso I, 19, 2.º». Este bloque se publicó semanalmente hasta el 25/02/1904.',
+    quote: '«Para informes dirigirse á Mr. ASHER HUDDLESTONE — Alfonso I, 19, 2.º — Zaragoza.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0178/HMZ_P0178_1903-08-27/HMZ_P0178_1903-08-27_0008.tif',
+    keywords: 'direccion domicilio vivia despacho alfonso i 19 segundo zaragoza gresham 1903 1904 lacarelle'
+  },
+  {
+    id: 'd06', dossier: 'seguros', year: 1905, date: '16 junio 1905',
+    title: 'Guillermo E. Dunn, Director de La Gresham en España',
+    source: 'Gaceta de Madrid, núm. 167, 16/06/1905, p. 1103',
+    img: 'img/06_1905-06-16_guillermo_e_dunn_gaceta.jpg',
+    look: 'Al pie del balance anual de La Gresham figura la firma de «Guillermo E. Dunn» (Director de la Sucursal Española en Madrid, Alcalá 23, documentado de 1894 a 1907). [Hipótesis] Posible pariente materno de Asher Huddlestone Dunn.',
+    quote: '«Certifico: que lo que antecede es copia literal de la traducción del balance al 31 de Diciembre de 1904 de la Compañía inglesa de Seguros sobre la Vida «La Gresham», de Londres. Madrid 15 de Junio de 1905.= Guillermo E. Dunn.»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1905/167/A01102-01103.pdf',
+    hypothesis: true,
+    keywords: 'guillermo e dunn ge dunn director sucursal espanola gresham apellido materno gaceta de madrid 1894 1903 1905 1907'
+  },
+  {
+    id: 'd07', dossier: 'seguros', year: 1909, date: '10 julio 1909',
+    title: 'Registro oficial de seguros: La Gresham y La Unión Suiza',
+    source: 'Gaceta de Madrid, núm. 191, 10/07/1909, p. 56',
+    img: 'img/07_1909-07-10_registro_seguros_gaceta.jpg',
+    look: 'Inscripción oficial en la Comisaría General de Seguros de «Gresham (La)» (ramo de vida) y «Unión Suiza (La), Seguro de cristales», acreditando que ambas entidades representadas por Asher eran aseguradoras de ramos complementarios.',
+    quote: '«Gresham (La).» / «Unión Suiza (La), Seguro de cristales.»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1909/191/A00056-00056.pdf',
+    keywords: 'registro seguros gresham union suiza seguro de cristales gaceta de madrid 1909'
+  },
+  {
+    id: 'd08', dossier: 'seguros', year: 1903, date: 'Contexto urbano · Zaragoza',
+    title: 'Calle Alfonso I de Zaragoza hacia El Pilar',
+    source: 'Wikimedia Commons · Autor: PMRMaeyaert (CC BY-SA 3.0 es)',
+    img: 'img/08_foto_zaragoza_calle_alfonso_i.jpg',
+    look: 'Perspectiva de la calle Alfonso I, eje comercial del centro de Zaragoza donde estuvo instalado el despacho y vivienda de Asher Huddlestone en el n.º 19, piso 2.º (1903–1904).',
+    quote: '',
+    url: 'https://commons.wikimedia.org/wiki/File:Zaragoza-PM_52742.jpg',
+    keywords: 'foto calle alfonso i zaragoza pilar domicilio edificio'
+  },
+
+  // Dossier 2: Consulado
+  {
+    id: 'd09', dossier: 'consulado', year: 1903, date: '4 agosto 1903',
+    title: 'Visita protocolaria al alcalde de Zaragoza',
+    source: 'El Mercantil de Aragón, 04/08/1903, p. 3 (HMZ)',
+    img: 'img/09_1903-08-04_visita_alcalde_zaragoza.jpg',
+    look: 'En la sección «Ecos del concejo» se reseña la presentación oficial del nuevo vicecónsul británico al alcalde Laguna el 3 de agosto de 1903 (escrito «Huddestone»).',
+    quote: '«—El vice cónsul británico en esta capital Mr. Asher Huddestone [sic] ofreció ayer sus respetos al alcalde Sr. Laguna.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0154/HMZ_P0154_1903-08-04/HMZ_P0154_1903-08-04_0003.tif',
+    keywords: 'visita alcalde laguna mercantil de aragon viceconsul britanico zaragoza 1903 agosto'
+  },
+  {
+    id: 'd10', dossier: 'consulado', year: 1904, date: '29 marzo 1904',
+    title: 'Autorización consular oficial en la Gaceta de Madrid',
+    source: 'Gaceta de Madrid, núm. 89, 29/03/1904, p. 1268 (BOE-A-1904-1971)',
+    img: 'img/10_1904-03-29_gaceta_exequatur.jpg',
+    look: 'Ministerio de Estado, Sección de Consulado: concesión de autorización oficial del Gobierno español para ejercer como Vicecónsul de Inglaterra en Zaragoza.',
+    quote: '«Además se han concedido autorizaciones á los señores: [...] Huddlestone (Asher), Vicecónsul de Inglaterra en Zaragoza.»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1904/089/A01268-01268.pdf',
+    keywords: 'exequatur gaceta de madrid ministerio de estado viceconsul inglaterra zaragoza 1904 marzo boe'
+  },
+  {
+    id: 'd11', dossier: 'consulado', year: 1904, date: '1904 · Foreign Office List',
+    title: 'Adscripción al Distrito Consular de Barcelona',
+    source: 'The Foreign Office List 1904, p. 39 / leaf n67 (Archive.org)',
+    img: 'img/11_1904_fo_list_distrito_barcelona.jpg',
+    look: 'Bajo «Spain — Barcelona (M)» (Consul-General J. F. Roberts) figura «Saragossa | Vice-Consul | A. Huddlestone» con guiones en salario y gastos de oficina (puesto honorario no remunerado).',
+    quote: '«Saragossa | Vice-Consul | A. Huddlestone | — | — | — | —»',
+    url: 'https://archive.org/details/foreignofficelist1904/page/n67',
+    keywords: 'foreign office list 1904 distrito consular barcelona roberts saragossa viceconsul honorario'
+  },
+  {
+    id: 'd12', dossier: 'consulado', year: 1904, date: '1904 · Foreign Office List',
+    title: 'Hoja de servicios oficial: nombramiento del 6 de julio de 1903',
+    source: 'The Foreign Office List 1904, p. 151 / leaf n207 (Archive.org)',
+    img: 'img/12_1904_fo_list_services.jpg',
+    look: 'Entrada alfabética en «Statement of Services» con la fecha exacta de nombramiento británico (6 de julio de 1903) y su encuadre en el Distrito Consular de Barcelona.',
+    quote: '«HUDDLESTONE, ASHER, appointed Vice-Consul at Saragossa, in the Consular District of Barcelona, July 6, 1903.»',
+    url: 'https://archive.org/details/foreignofficelist1904/page/n207',
+    keywords: 'foreign office list 1904 statement of services 6 julio 1903 nombramiento'
+  },
+  {
+    id: 'd13', dossier: 'consulado', year: 1905, date: '1905 · Foreign Office List',
+    title: 'Registro oficial de dimisión (1 de noviembre de 1904)',
+    source: 'The Foreign Office List 1905, p. 151 / leaf n203 (Archive.org)',
+    img: 'img/13_1905_fo_list_resigned.jpg',
+    look: 'El asterisco (*HUDDLESTONE, ASHER) identifica a los antiguos oficiales consulares retirados en vida y fija el cierre exacto de su mandato el 1 de noviembre de 1904.',
+    quote: '«*HUDDLESTONE, ASHER, was Vice-Consul at Saragossa, in the Consular District of Barcelona from July 6, 1903, to November 1, 1904, when he resigned.»',
+    url: 'https://archive.org/details/foreignofficelist1905/page/n203',
+    keywords: 'foreign office list 1905 dimision resigned 1 noviembre 1904 cese'
+  },
+  {
+    id: 'd14', dossier: 'consulado', year: 1905, date: '14 febrero 1905',
+    title: 'Autorización a su sucesor en Zaragoza: Enrique Miret',
+    source: 'Heraldo de Aragón, 14/02/1905, p. 2 (HMZ)',
+    img: 'img/14_1905-02-14_sucesor_enrique_miret.jpg',
+    look: 'Nota oficial en prensa zaragozana confirmando el relevo en el viceconsulado a favor de D. Enrique Miret (nombrado por Londres el 10/12/1904).',
+    quote: '«Se ha concedido superior autorización á D. Enrique Miret para desempeñar el cargo de vicecónsul honorario de la Gran Bretaña en Zaragoza.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0178/HMZ_P0178_1905-02-14/HMZ_P0178_1905-02-14_0002.tif',
+    keywords: 'enrique miret sucesor relevo viceconsul zaragoza 1905 febrero heraldo de aragon'
+  },
+  {
+    id: 'd15', dossier: 'consulado', year: 1928, date: '1928 · Foreign Office List',
+    title: 'Última entrada en The Foreign Office List (1928)',
+    source: 'The Foreign Office List 1928, p. 283 / leaf n325 (Archive.org)',
+    img: 'img/15_1928_fo_list_ultima_mencion.jpg',
+    look: 'Entrada abreviada que confirma su permanencia en el listado británico hasta 1928 sin ningún segundo destino consular posterior a noviembre de 1904.',
+    quote: '«*HUDDLESTONE, ASHER, resigned, Nov. 1, 1904. For statement of services see Edition for 1922.»',
+    url: 'https://archive.org/details/foreign-office-list-1928/page/n325',
+    keywords: 'foreign office list 1928 1922 ultima mencion retirado consul'
+  },
+  {
+    id: 'd16', dossier: 'consulado', year: 1903, date: '1903–1904 · TNA Kew',
+    title: 'Expediente FO 637/46: Correspondencia de Vicecónsules (Barcelona)',
+    source: 'The National Archives, Kew · Ref. FO 637/46 (ID C2034381)',
+    img: 'img/16_tna_fo637_46_correspondencia.jpg',
+    look: 'Legajo físico conservado en Londres con la correspondencia remitida por los vicecónsules del distrito al Consulado General de Barcelona entre enero de 1903 y diciembre de 1904.',
+    quote: '«Consulate, Barcelona, Spain: Correspondence from Vice-Consuls. 1903 Jan. 1 – 1904 Dec. 31.»',
+    url: 'https://beta.nationalarchives.gov.uk/catalogue/id/C2034381/',
+    keywords: 'tna kew fo 637/46 national archives correspondencia viceconsules barcelona 1903 1904'
+  },
+  {
+    id: 'd17', dossier: 'consulado', year: 1903, date: '1903–1914 · TNA Kew',
+    title: 'Expediente FO 365/229: Sello del Viceconsulado de Zaragoza',
+    source: 'The National Archives, Kew · Ref. FO 365/229 (ID C3731784)',
+    img: 'img/17_tna_fo365_229_sello_zaragoza.jpg',
+    look: 'Ficha catalográfica de los sellos y tampones oficiales del Viceconsulado británico en Zaragoza custodiados en Kew.',
+    quote: '«Foreign Office: Seals and Ink Stamps — Spain. Saragossa. Vice-Consulate.»',
+    url: 'https://beta.nationalarchives.gov.uk/catalogue/id/C3731784/',
+    keywords: 'tna kew fo 365/229 sello tampon viceconsulado saragossa zaragoza'
+  },
+
+  // Dossier 3: Zaragoza Foot-Ball Club
+  {
+    id: 'd18', dossier: 'futbol', year: 1903, date: '19 noviembre 1903',
+    title: 'Primera Junta Directiva del Zaragoza Foot-Ball Club',
+    source: 'Diario de Avisos de Zaragoza, 19/11/1903, p. 1 (HMZ)',
+    img: 'img/18_1903-11-19_diario_avisos_zfc.jpg',
+    look: 'En la lista de la primera directiva elegida el 18/11/1903 se distingue claramente a Hugo Sheridan Gárrat (vicepresidente) de Asher Huddlestone (tesorero y «vice cónsul inglés»).',
+    quote: '«Presidente, José Navarro Marín; vicepresidente, Hugo Sheridan Gárrat; secretario, Sixto P. Rodríguez; tesorero, Asher Huddlestone (vice cónsul inglés)...»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0015/HMZ_P0015_1903-11-19/HMZ_P0015_1903-11-19_0001.tif',
+    keywords: 'zaragoza foot-ball club futbol tesorero junta directiva diario de avisos sheridan 1903 noviembre'
+  },
+  {
+    id: 'd19', dossier: 'futbol', year: 1903, date: '19 noviembre 1903',
+    title: 'Crónica «De Sport — Zaragoza Foot-Ball Club»',
+    source: 'El Progreso (Zaragoza), 19/11/1903, p. 2 (HMZ)',
+    img: 'img/19_1903-11-19_el_progreso_zfc.jpg',
+    look: 'Crónica detallada de la reunión constituyente en la Academia Fortún. Confirma el cargo de tesorero de Asher Huddlestone (impreso «Huddestone») como Vice Cónsul Inglés.',
+    quote: '«Tesorero.—Asher Huddestone [sic] (Vice Cónsul Inglés).»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0147/HMZ_P0147_1903-11-19/HMZ_P0147_1903-11-19_0002.tif',
+    keywords: 'el progreso zaragoza foot-ball club futbol academia fortun tesorero 1903 noviembre'
+  },
+  {
+    id: 'd20', dossier: 'futbol', year: 1904, date: '19 enero 1904',
+    title: 'Reelección como tesorero bajo el Conde de Sobradiel',
+    source: 'Diario de Zaragoza, 19/01/1904, p. 2 (HMZ)',
+    img: 'img/20_1904-01-19_junta_sobradiel_zfc.jpg',
+    look: 'En la junta general del 17/01/1904 se renueva la directiva con el Conde de Sobradiel en la presidencia; Asher («don Aster Huddlestone») mantiene la tesorería.',
+    quote: '«Presidente, señor conde de Sobradiel; vicepresidente, don Hugo Stridan [sic] Garratt; secretario, don Sixto Rodríguez; tesorero, don Aster [sic] Huddlestone.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0013/HMZ_P0013_1904-01-19/HMZ_P0013_1904-01-19_0002.tif',
+    keywords: 'conde de sobradiel zaragoza foot-ball club futbol tesorero diario de zaragoza 1904 enero'
+  },
+
+  // Dossier 4: Vida social 1904
+  {
+    id: 'd21', dossier: 'social', year: 1904, date: '4 julio 1904',
+    title: 'Segundo premio en el certamen del Tiro Nacional',
+    source: 'Diario de Zaragoza, 04/07/1904, p. 1 (HMZ)',
+    img: 'img/21_1904-07-04_tiro_nacional.jpg',
+    look: 'Concurso mensual del 3 de julio de 1904 en el polígono del barrio de Venecia con 35 socios matriculados: «Mr. Asher Hudlestone» alcanza el segundo puesto.',
+    quote: '«...tomando parte 35 matriculados, alcanzando el primer premio don Francisco Blasco, el segundo Mr. Asher Hudlestone [sic], tercero don Luis Díaz y cuarto don Ángel Conesa.»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0013/HMZ_P0013_1904-07-04/HMZ_P0013_1904-07-04_0001.tif',
+    keywords: 'tiro nacional segundo premio barrio de venecia diario de zaragoza 1904 julio deporte'
+  },
+  {
+    id: 'd22', dossier: 'social', year: 1904, date: '15 julio 1904',
+    title: 'Banquete del 14 de Julio en el Hotel del Universo',
+    source: 'El Progreso (Zaragoza), 15/07/1904, p. 1 (HMZ)',
+    img: 'img/22_1904-07-15_banquete_14_julio.jpg',
+    look: '«Sir Huddlestone, representante de La Gresham» ocupa el puesto de honor a la izquierda del cónsul francés M. Utard (junto a su vecino de edificio Mr. Lacarelle) y brinda por la República española.',
+    quote: '«Presidió la mesa el cónsul francés Mr. Utard, que tenía á su derecha á Mr. Berger y á su izquierda á Sir Huddlestone. [...] Sir Huddlestone, Mr. Fritz y Mr. Milton brindaron en igual sentido, abogando además por la instauración de la República española...»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0147/HMZ_P0147_1904-07-15/HMZ_P0147_1904-07-15_0001.tif',
+    keywords: 'banquete 14 de julio hotel del universo brindis republica espanola utard lacarelle sir huddlestone el progreso 1904'
+  },
+  {
+    id: 'd23', dossier: 'social', year: 1904, date: '27 septiembre 1904',
+    title: 'Regreso a Zaragoza de «Madame Huddlestone»',
+    source: 'Heraldo de Aragón, 27/09/1904, p. 6 (HMZ)',
+    img: 'img/23_1904-09-27_madame_huddlestone.jpg',
+    look: 'Primera persona mencionada en la nota de sociedad «Han regresado á Zaragoza en los últimos días»: «Madame Huddlestone» (su esposa Clara Mengual), última aparición de la familia en la prensa zaragozana.',
+    quote: '«Han regresado á Zaragoza en los últimos días: Madame Huddlestone, don Gaspar Castellano...»',
+    url: 'https://www.zaragoza.es/hemeroteca/prensa/HMZ_P0178/HMZ_P0178_1904-09-27/HMZ_P0178_1904-09-27_0006.tif',
+    keywords: 'madame huddlestone clara mengual regreso zaragoza heraldo de aragon 1904 septiembre'
+  },
+
+  // Dossier 5: Barcelona
+  {
+    id: 'd24', dossier: 'barcelona', year: 1910, date: 'c. 1910 · Fotografía histórica',
+    title: 'Plaça de Catalunya de Barcelona hacia 1910',
+    source: 'Wikimedia Commons · Baldomer Gili Roig (Dominio Público)',
+    img: 'img/24_1910_foto_placa_catalunya.jpg',
+    look: 'Vista histórica de la Plaça de Catalunya en la década en que La Gresham tenía instalada su delegación regional para Cataluña, Aragón, Valencia y Baleares en el n.º 9.',
+    quote: '',
+    url: 'https://commons.wikimedia.org/wiki/Category:Old_photographs_of_Pla%C3%A7a_de_Catalunya_(Barcelona)',
+    keywords: 'foto placa catalunya barcelona 1910 baldomer gili roig gresham'
+  },
+  {
+    id: 'd25', dossier: 'barcelona', year: 1916, date: '1916 · Fotografía histórica',
+    title: 'Plaça de Catalunya, 9 (Casa Narcís Pla) — sede de La Gresham',
+    source: 'Wikimedia Commons · Archivo histórico 1916 (Dominio Público)',
+    img: 'img/25_1916_foto_placa_catalunya_9.jpg',
+    look: 'Fachada del n.º 9 de la Plaça de Catalunya (Casa Narcís Pla, antes de su reforma como Casa Pich i Pon en 1918), edificio que albergó las oficinas regionales de La Gresham.',
+    quote: '',
+    url: 'https://commons.wikimedia.org/wiki/Category:Casa_Pich_i_Pon',
+    keywords: 'foto placa catalunya 9 casa narcis pla pich i pon gresham barcelona 1916'
+  },
+  {
+    id: 'd26', dossier: 'barcelona', year: 1914, date: '1914 · Fotografía histórica',
+    title: 'Església dels Josepets de Gràcia (1914)',
+    source: 'Wikimedia Commons · Josep Salvany i Blanch (Dominio Público)',
+    img: 'img/26_1914_foto_esglesia_josepets.jpg',
+    look: 'Fachada de la iglesia parroquial de los Josepets (Plaça Lesseps), templo donde se celebró en abril de 1929 la boda de su hija Clara Huddlestone con Juan de Viala Grau.',
+    quote: '',
+    url: 'https://commons.wikimedia.org/wiki/Category:Esgl%C3%A9sia_dels_Josepets_de_Gr%C3%A0cia',
+    keywords: 'foto esglesia josepets gracia salvany 1914 barcelona parroquia boda'
+  },
+  {
+    id: 'd27', dossier: 'barcelona', year: 1925, date: 'c. 1920–1930 · Fotografía histórica',
+    title: 'Plaça de Lesseps y parroquia de los Josepets',
+    source: 'Wikimedia Commons · AFCEC (Dominio Público)',
+    img: 'img/27_1925_foto_placa_lesseps_josepets.jpg',
+    look: 'Entorno urbano de la Plaça de Lesseps y los Josepets en la década de 1920, coincidiendo con la boda de Clara Huddlestone en abril de 1929.',
+    quote: '',
+    url: 'https://commons.wikimedia.org/wiki/Category:Esgl%C3%A9sia_dels_Josepets_de_Gr%C3%A0cia',
+    keywords: 'foto placa lesseps josepets 1920 1925 barcelona'
+  },
+  {
+    id: 'd28', dossier: 'barcelona', year: 1929, date: '7 abril 1929',
+    title: 'Boda de Clara Huddlestone en los Josepets de Barcelona',
+    source: 'El Día Gráfico (Barcelona), 07/04/1929, p. 36 (BVPH MCU)',
+    img: 'img/28_1929-04-07_boda_clarita_josepets.jpg',
+    look: 'Crónica de Badalona (6 de abril) sobre el enlace de Juan de Viala y Grau con «Clarita Huddlestone», describiendo a Asher como «el acomodado comerciante del mismo nombre, residente en la capital».',
+    quote: '«...ha contraído matrimonial enlace en la iglesia parroquial de los Josepets de Barcelona el ilustrado joven don Juan de Viala y Grau [...] con la encantadora señorita Clarita Huddlestone, hija del acomodado comerciante del mismo nombre, residente en la capital.»',
+    url: 'https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001062077&idImagen=2008736022&texto_busqueda=Huddlestone',
+    keywords: 'boda clarita clara huddlestone juan de viala grau josepets barcelona acomodado comerciante dia grafico 1929'
+  },
+  {
+    id: 'd29', dossier: 'barcelona', year: 1938, date: '3 abril 1938',
+    title: 'Rivière, S. A. (Barcelona) desde San Sebastián durante la guerra',
+    source: 'BOE (Burgos), núm. 529, 03/04/1938, p. 6580',
+    img: 'img/29_1938-04-03_boe_riviere_san_sebastian.jpg',
+    look: 'Siete semanas antes del registro laboral de Asher en Barcelona, el Consejero-Gerente Francisco Luis Rivière Manén declara desde San Sebastián no poder acceder a la contabilidad ni fábrica de Rivière, S. A. en Barcelona.',
+    quote: '«...don Francisco Luis Rivière Manen, con residencia en San Sebastián [...] como Consejero-Gerente de Rivière, S. A., domiciliada en Barcelona [...] se encuentra imposibilitada de presentar [...] documento alguno de contabilidad.»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1938/529/A06580-06580.pdf',
+    keywords: 'riviere sa francisco luis riviere manen san sebastian boe 1938 guerra civil colectivizada'
+  },
+  {
+    id: 'd30', dossier: 'barcelona', year: 1938, date: '22 mayo 1938',
+    title: 'Asher Huddlestone Dunn en Trefilería Barcelonesa (9.599,20 ptas.)',
+    source: 'Gaceta de la República, núm. 142, 22/05/1938, p. 993',
+    img: 'img/30_1938-05-22_gaceta_asher_trefileria.jpg',
+    look: 'Acredita su nombre completo con apellido materno («Huddlestone Dunn, Asher»), nacionalidad inglesa, categoría de empleado, sueldo anual de 9.599,20 ptas. y a sus compañeros Roberto Iglesias (7.280 ptas.) y Fernando Ruvira (6.240 ptas.).',
+    quote: '«Huddlestone Dunn (Asher), inglés, empleado, Trefilería Barcelona, pesetas anuales 9.599\'20, Barcelona.»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1938/142/B00992-00993.pdf',
+    keywords: 'trefileria barcelonesa barcelona can riviere sueldo salario 9599 9.599 184,60 gaceta de la republica 1938 mayo dunn carta identidad profesional'
+  },
+  {
+    id: 'd31', dossier: 'barcelona', year: 1938, date: '22 mayo 1938',
+    title: 'Cambio oficial de la libra esterlina en la misma Gaceta',
+    source: 'Gaceta de la República, núm. 142, 22/05/1938, p. 992',
+    img: 'img/31_1938-05-22_gaceta_cambio_libra.jpg',
+    look: 'Tabla del Centro Oficial de Contratación de Moneda (9 de mayo de 1938): Libras esterlinas a 101 ptas. (compra) y 106 ptas. (venta), lo que equivale el salario de Asher a ~£90,56 anuales.',
+    quote: '«Libras esterlinas: Compra 101\'— / Venta 106\'—»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1938/142/B00992-00993.pdf',
+    keywords: 'libra esterlina cambio oficial 106 pesetas 90,56 gaceta de la republica 1938'
+  },
+  {
+    id: 'd32', dossier: 'barcelona', year: 1938, date: '1 julio 1938',
+    title: 'Escala salarial de Trefilería Barcelonesa, I. O. C.: peón a 5.720 ptas.',
+    source: 'Gaceta de la República, núm. 182, 01/07/1938, p. 9',
+    img: 'img/32_1938-07-01_gaceta_tonelli_peon.jpg',
+    look: 'Cuarto trabajador extranjero documentado en «Trefilería Barcelonesa, I. O. C.»: Liberale Tonelli Mazzei (italiano, peón, 5.720 ptas./año = 110 ptas./sem.), confirmando la posición sénior de Asher.',
+    quote: '«Tonelli Mazzei (Liberale), italiano, peón, Trefilería Barcelonesa, I. O. C., 5.720 pesetas, Barcelona.»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1938/182/B00009-00009.pdf',
+    keywords: 'tonelli peon 5720 trefileria barcelonesa ioc escala salarial 1938 julio'
+  },
+  {
+    id: 'd33', dossier: 'barcelona', year: 1938, date: '1938 · TNA Kew',
+    title: 'Expediente FO 371/22681/902: Suministro de alimentos a británicos en Barcelona',
+    source: 'The National Archives, Kew · Ref. FO 371/22681/902 (ID C6427915)',
+    img: 'img/33_1938_tna_fo371_alimentos_bcn.jpg',
+    look: 'Expediente del Foreign Office en Kew sobre el abastecimiento de víveres a los súbditos británicos que permanecieron en Barcelona durante 1938.',
+    quote: '«Supply of food to British subjects in Barcelona. Code 41 file 902.»',
+    url: 'https://beta.nationalarchives.gov.uk/catalogue/id/C6427915/',
+    keywords: 'tna kew fo 371/22681/902 suministro alimentos britanicos barcelona 1938 guerra civil'
+  },
+
+  // Dossier 6: Lloret de Mar
+  {
+    id: 'd34', dossier: 'lloret', year: 1942, date: '16 agosto 1942',
+    title: 'Primera misa de sufragio por Clara Mengual',
+    source: 'Hoja Parroquial de Lloret de Mar, núm. 166, 16/08/1942, p. 69',
+    img: 'img/34_1942-08-16_lloret_clara_mengual.jpg',
+    look: 'En la lista de misas de la semana figura el martes 18 de agosto (8:30 h) «pro Clara Mengual», acreditando que ya había fallecido en o antes de agosto de 1942.',
+    quote: '«Martes 18: 8:30 h — pro Clara Mengual.»',
+    url: 'https://www.lloret.cat/pandora/pdf.raw?query=id:0000051994&page=69&lang=ca&view=premsa',
+    keywords: 'clara mengual muerte fallecimiento defuncion lloret de mar hoja parroquial 1942 agosto'
+  },
+  {
+    id: 'd35', dossier: 'lloret', year: 1952, date: '26 octubre 1952',
+    title: 'Primera constancia de Asher Huddlestone como difunto',
+    source: 'Full Parroquial de Lloret de Mar, 26/10/1952, p. 172',
+    img: 'img/35_1952-10-26_lloret_asher_difunto.jpg',
+    look: 'Misa anunciada para el sábado 1 de noviembre de 1952 (Todos los Santos, 11:30 h) «pro Asher Hddletone» (errata tipográfica). Acota su fallecimiento entre mayo de 1938 y octubre de 1952.',
+    quote: '«Sábado 1 [noviembre 1952], 11:30 h — pro Asher Hddletone [sic].»',
+    url: 'https://www.lloret.cat/pandora/pdf.raw?query=id:0000054326&page=172&lang=ca&view=premsa',
+    keywords: 'asher muerte fallecimiento defuncion 1952 octubre noviembre lloret de mar full parroquial hddletone'
+  },
+  {
+    id: 'd36', dossier: 'lloret', year: 1954, date: '29 agosto 1954',
+    title: 'Sufragio «pro Clara Mengual de Huddlestone»',
+    source: 'Full Parroquial de Lloret de Mar, 29/08/1954, p. 140',
+    img: 'img/36_1954-08-29_lloret_clara_de_huddlestone.jpg',
+    look: 'Misa del jueves 2 de septiembre de 1954 (7:15 h) con la grafía íntegra del matrimonio: «pro Clara Mengual de Huddlestone».',
+    quote: '«Jueves 2 [septiembre 1954]: pro Clara Mengual de Huddlestone.»',
+    url: 'https://www.lloret.cat/pandora/pdf.raw?query=id:0000054744&page=140&lang=en&view=global',
+    keywords: 'clara mengual de huddlestone esposa matrimonio lloret de mar 1954 agosto'
+  },
+  {
+    id: 'd37', dossier: 'lloret', year: 1957, date: '2 junio 1957',
+    title: 'Sufragio por Clara Mengual y Juan-Enrique Huddlestone',
+    source: 'Full Parroquial de Lloret de Mar, 02/06/1957, p. 88',
+    img: 'img/37_1957-06-02_lloret_juan_enrique.jpg',
+    look: 'Misa del lunes 3 de junio de 1957 (8:30 h) «pro Clara Mengual y Juan-Enrique Huddlestone» (repetida el 09/06/1957, p. 92). [Hipótesis] Posible hijo varón fallecido antes de junio de 1957.',
+    quote: '«Lunes 3 [junio 1957], 8:30 h — pro Clara Mengual y Juan-Enrique Huddlestone.»',
+    url: 'https://www.lloret.cat/pandora/pdf.raw?query=id:0000055426&page=88&lang=ca&view=premsa',
+    hypothesis: true,
+    keywords: 'juan-enrique juan enrique huddlestone clara mengual lloret de mar 1957 junio hijo'
+  },
+  {
+    id: 'd38', dossier: 'lloret', year: 1959, date: '9 agosto 1959',
+    title: 'Misas conjuntas «pro Asher Huddlestone» y «pro Clara Mengual»',
+    source: 'Full Parroquial de Lloret de Mar, 09/08/1959, p. 128',
+    img: 'img/38_1959-08-09_lloret_asher_y_clara.jpg',
+    look: 'Domingo 9 de agosto de 1959: a las 10 h «pro Asher Huddlestone» y a las 12:30 h «pro Clara Mengual» (anunciadas también el 02/08/1959, p. 124).',
+    quote: '«10 h — pro Asher Huddlestone / 12:30 h — pro Clara Mengual.»',
+    url: 'https://www.lloret.cat/pandora/pdf.raw?query=id:0000055846&page=128&lang=en&view=premsa',
+    keywords: 'asher huddlestone clara mengual misas lloret de mar 1959 agosto'
+  },
+
+  // Dossier 7: Carmen Huddlestone Mengual
+  {
+    id: 'd39', dossier: 'carmen', year: 1923, date: 'Curso 1923–1924',
+    title: '«Miss Huddlestone», profesora de inglés en Badalona',
+    source: 'Escola Municipal d\'Arts i Oficis de Badalona (Arxiu Diputació de Barcelona)',
+    img: 'img/39_1923-1924_diba_miss_huddlestone.jpg',
+    look: 'En la sección «Assignatures lliures» (p. 20 / PDF p. 22) consta «Miss Huddlestone» impartiendo Anglès primer curs (aulas 12) y segon curs (aula 11) en c/ Reial, 145.',
+    quote: '«Anglès, primer curs [...] Miss Huddlestone / Anglès, segon curs [...] Miss Huddlestone.»',
+    url: 'https://media.diba.cat/diba/fitxers/arxiu/fulletons/bib_22105_1923-1924_baixa.pdf',
+    keywords: 'carmen miss huddlestone badalona escola municipal arts i oficis angles ingles profesora 1923 1924 diba'
+  },
+  {
+    id: 'd40', dossier: 'carmen', year: 1935, date: '9 agosto 1935',
+    title: 'Confirmación ministerial en la Escuela Elemental de Trabajo de Badalona',
+    source: 'Gaceta de Madrid, núm. 221, 09/08/1935, p. 1283',
+    img: 'img/40_1935-08-09_gaceta_carmen_badalona.jpg',
+    look: 'Orden de 6 de agosto de 1935 que confirma a «doña Carmen Hudlestone» [sic] como profesora de la Escuela Elemental de Trabajo de Badalona, procedente de la antigua Escuela Municipal de Artes y Oficios.',
+    quote: '«...confirmar en sus respectivos cargos [...] en la Escuela Elemental de Trabajo de Badalona [...] doña Carmen Hudlestone [sic].»',
+    url: 'https://www.boe.es/datos/pdfs/BOE/1935/221/A01283-01284.pdf',
+    keywords: 'carmen huddlestone hudlestone badalona escuela elemental de trabajo gaceta de madrid 1935 agosto profesora'
+  },
+  {
+    id: 'd41', dossier: 'carmen', year: 1940, date: 'Curso 1940–1941',
+    title: 'Cuadro de Profesores de Badalona: «Srta. Carmen Hudlestone»',
+    source: 'Escuela Elemental del Trabajo de Badalona (Arxiu Diputació de Barcelona, p. 13)',
+    img: 'img/41_1940-1941_diba_carmen_badalona.jpg',
+    look: 'Continuidad docente en la posguerra bajo la rúbrica «Idiomas»: «Srta. Carmen Hudlestone, Profesora de Idiomas» (también citada en la p. 16 como colaboradora de la Escuela).',
+    quote: '«Idiomas: Srta. Carmen Hudlestone, Profesora de Idiomas.»',
+    url: 'https://media.diba.cat/diba/fitxers/arxiu/fulletons/bib_22565_1940_1941_baixa.pdf',
+    keywords: 'carmen hudlestone badalona escuela elemental trabajo 1940 1941 idiomas profesora diba'
+  },
+  {
+    id: 'd42', dossier: 'carmen', year: 1964, date: '23 mayo 1964',
+    title: 'Diploma oficial de inglés para Enseñanza Media (BOE)',
+    source: 'BOE, núm. 124, 23/05/1964, p. 6726 (BOE-A-1964-8733)',
+    img: 'img/42_1964-05-23_boe_diploma_carmen.jpg',
+    look: 'Orden del Ministerio de Educación Nacional (28/04/1964) declarando apta en inglés a «D.ª Carmen Huddlestone Mengual» tras superar el examen del 06/04/1964 en Madrid.',
+    quote: '«...declarar aptos en el idioma inglés [...] D.ª Carmen Huddlestone Mengual.»',
+    url: 'https://www.boe.es/boe/dias/1964/05/23/pdfs/A06726-06726.pdf',
+    keywords: 'carmen huddlestone mengual diploma ingles ensenanza media boe 1964 mayo profesora'
+  },
+  {
+    id: 'd43', dossier: 'carmen', year: 1927, date: 'Edificio de 1927 · Badalona',
+    title: 'Antigua Escola Elemental de Treball de Badalona',
+    source: 'Wikimedia Commons · Autora: Catgirl (CC BY-SA 4.0)',
+    img: 'img/43_foto_badalona_escola_treball.jpg',
+    look: 'Fachada histórica (fecha «1927», c/ Pare Claret, 2, hoy Conservatori de Música de Badalona) del centro donde impartió inglés Carmen Huddlestone Mengual.',
+    quote: '',
+    url: 'https://commons.wikimedia.org/wiki/File:Conservatori_de_Badalona,_antiga_Escola_de_Treball2.jpg',
+    keywords: 'foto badalona escola elemental de treball conservatori pare claret 1927 carmen'
+  }
+];
+
+const CHRONO_ROWS = [
+  { date: '1894–1907', text: 'Guillermo E. Dunn (G. E. Dunn) firma como Director de la Sucursal Española de La Gresham (Madrid, Alcalá 23). [Hipótesis] Posible pariente materno de Asher Huddlestone Dunn.', source: 'Gaceta de Madrid, 1894–1907', docId: 'd06' },
+  { date: '19–26 mar. 1903', text: 'Llegada o toma de posesión de Asher Huddlestone en Zaragoza como inspector provincial de La Gresham (anuncio del 19/03 sin inspector; 26/03 primera mención).', source: 'Diario de Zaragoza, 19 y 26/03/1903, p. 4', docId: 'd02' },
+  { date: '6 jul. 1903', text: 'El Foreign Office nombra a Asher Huddlestone primer Vicecónsul británico (no remunerado) en Zaragoza, adscrito al Distrito Consular de Barcelona.', source: 'The Foreign Office List 1904, pp. xii, 39 y 151', docId: 'd12' },
+  { date: '29 jul. 1903', text: 'J. Juan Lubat (Barcelona) nombra a Asher Huddlestone delegado para Zaragoza y provincia de La Unión Suiza (Seguro de cristales).', source: 'Heraldo de Aragón, 29/07/1903, p. 5', docId: 'd04' },
+  { date: '3 ago. 1903', text: 'Visita protocolaria del vicecónsul británico al alcalde de Zaragoza, Sr. Laguna.', source: 'El Mercantil de Aragón, 04/08/1903, p. 3', docId: 'd09' },
+  { date: '27 ago. 1903', text: 'Se publica su dirección exacta en Zaragoza: calle Alfonso I, 19, 2.º (hasta el 25/02/1904).', source: 'Heraldo de Aragón, 27/08/1903, p. 8', docId: 'd05' },
+  { date: '18 nov. 1903', text: 'Elegido tesorero en la primera Junta Directiva del Zaragoza Foot-Ball Club (vicepresidente: Hugo Sheridan).', source: 'Diario de Avisos y El Progreso, 19/11/1903', docId: 'd18' },
+  { date: '17 ene. 1904', text: 'Reelegido tesorero del Zaragoza Foot-Ball Club bajo la presidencia del Conde de Sobradiel.', source: 'Diario de Zaragoza, 19/01/1904, p. 2', docId: 'd20' },
+  { date: '29 mar. 1904', text: 'El Ministerio de Estado español publica la autorización consular oficial a «Huddlestone (Asher), Vicecónsul de Inglaterra en Zaragoza».', source: 'Gaceta de Madrid, 29/03/1904, p. 1268', docId: 'd10' },
+  { date: '16 abr.–10 may. 1904', text: 'Disolución del primer Zaragoza F.C., subasta de material en The Alge School (26/04) y entrega del saldo de 58,55 ptas. al Asilo de Santo Dominguito de Val (10/05).', source: 'Diario de Avisos, 26/04 y 10/05/1904, p. 2', docId: 'd20' },
+  { date: '3 jul. 1904', text: 'Segundo premio (entre 35 socios) en el certamen mensual del Tiro Nacional (barrio de Venecia, Zaragoza).', source: 'Diario de Zaragoza, 04/07/1904, p. 1', docId: 'd21' },
+  { date: '14 jul. 1904', text: 'Puesto de honor en el banquete del 14 de Julio en el Hotel del Universo («Sir Huddlestone, representante de La Gresham»); brinda por la República española.', source: 'El Progreso, 15/07/1904, p. 1', docId: 'd22' },
+  { date: '27 sep. 1904', text: 'Regreso a Zaragoza de «Madame Huddlestone» (Clara Mengual), última aparición familiar en la prensa aragonesa.', source: 'Heraldo de Aragón, 27/09/1904, p. 6', docId: 'd23' },
+  { date: '1 nov. 1904', text: 'Dimisión de Asher Huddlestone como Vicecónsul británico en Zaragoza; Enrique Miret le sucede el 10/12/1904 (autorización española publicada el 14/02/1905).', source: 'Foreign Office List 1905; Heraldo de Aragón, 14/02/1905', docId: 'd13' },
+  { date: '1923–1924', text: 'Carmen Huddlestone Mengual («Miss Huddlestone») imparte inglés (1.º y 2.º curso) en la Escola Municipal d\'Arts i Oficis de Badalona.', source: 'Arxiu Diputació de Barcelona (bib_22105)', docId: 'd39' },
+  { date: '1928', text: 'Última mención de Asher Huddlestone en The Foreign Office List (oficial retirado desde nov. 1904, sin segundos nombramientos).', source: 'The Foreign Office List 1928, p. 283', docId: 'd15' },
+  { date: '~6 abr. 1929', text: 'Boda de su hija Clara («Clarita») Huddlestone con Juan de Viala Grau en la parroquia de los Josepets (Barcelona); Asher figura como «acomodado comerciante residente en la capital».', source: 'El Día Gráfico, 07/04/1929, p. 36', docId: 'd28' },
+  { date: '6 ago. 1935', text: 'Orden ministerial confirmando a Carmen Huddlestone como profesora de la Escuela Elemental de Trabajo de Badalona.', source: 'Gaceta de Madrid, 09/08/1935, p. 1283', docId: 'd40' },
+  { date: '22 may. 1938', text: 'Asher Huddlestone Dunn (inglés, empleado) solicita carta de identidad profesional en Barcelona en Trefilería Barcelonesa (Can Rivière) con 9.599,20 ptas./año (184,60 ptas./sem.).', source: 'Gaceta de la República, 22/05/1938, pp. 992–993', docId: 'd30' },
+  { date: '1940–1941', text: 'Srta. Carmen Hudlestone figura en el Cuadro de Profesores (Idiomas) de la Escuela Elemental del Trabajo de Badalona.', source: 'Arxiu Diputació de Barcelona (bib_22565)', docId: 'd41' },
+  { date: '≤ 16 ago. 1942', text: 'Fallecimiento de Clara Mengual (misa de sufragio anunciada el 16/08/1942 para el 18/08/1942).', source: 'Hoja Parroquial de Lloret de Mar, 16/08/1942, p. 69', docId: 'd34' },
+  { date: '≤ 26 oct. 1952', text: 'Primera constancia documental de Asher Huddlestone como difunto (misa del 01/11/1952 «pro Asher Hddletone»), acotando su fallecimiento a mayo 1938 – octubre 1952.', source: 'Full Parroquial de Lloret de Mar, 26/10/1952, p. 172', docId: 'd35' },
+  { date: '2 y 9 jun. 1957', text: 'Sufragios «pro Clara Mengual y Juan-Enrique Huddlestone» (fallecido antes de junio de 1957).', source: 'Full Parroquial de Lloret de Mar, 02 y 09/06/1957', docId: 'd37' },
+  { date: '2 y 9 ago. 1959', text: 'Misas de sufragio en Lloret de Mar «pro Asher Huddlestone» y «pro Clara Mengual».', source: 'Full Parroquial de Lloret de Mar, 09/08/1959, p. 128', docId: 'd38' },
+  { date: '23 may. 1964', text: 'Carmen Huddlestone Mengual declarada apta en inglés para el Diploma de docencia en Enseñanza Media no Oficial.', source: 'BOE, 23/05/1964, p. 6726 (BOE-A-1964-8733)', docId: 'd42' },
+  { date: '9 nov. 1980', text: 'Fallecimiento de Carmen Huddlestone Mengual en Barcelona a los 86 años (mención a la Medalla de Plata del Mérito al Trabajo).', source: 'La Vanguardia, 11/11/1980, p. 36', docId: 'd42' }
+];
+
+// Render dossiers & cards
+function renderDossiers() {
+  const root = document.getElementById('dossiersRoot');
+  root.innerHTML = DOSSIERS.map(dos => {
+    const docs = DOCUMENTS.filter(d => d.dossier === dos.id);
+    const cardsHtml = docs.map(doc => {
+      const idx = DOCUMENTS.indexOf(doc);
+      const hypBadge = doc.hypothesis ? ' <span class="tag-hipotesis">Hipótesis</span>' : '';
+      const quoteHtml = doc.quote ? `<blockquote class="doc-quote">${doc.quote}</blockquote>` : '';
+      return `
+        <article class="doc-card" id="card-${doc.id}">
+          <button type="button" class="doc-thumb-btn" data-idx="${idx}" aria-label="Ampliar: ${doc.title}">
+            <img src="${doc.img}" alt="${doc.title}" loading="lazy">
+            <span class="doc-zoom-badge">Ampliar</span>
+          </button>
+          <div class="doc-content">
+            <div class="doc-date">${doc.date}${hypBadge}</div>
+            <h3 class="doc-title">${doc.title}</h3>
+            <div class="doc-source">${doc.source}</div>
+            <div class="doc-look"><strong>Qué mirar</strong>${doc.look}</div>
+            ${quoteHtml}
+            <div class="doc-footer">
+              <button type="button" class="btn-open-img" data-idx="${idx}">Abrir en visor</button>
+              <a class="ext-link" href="${doc.url}" target="_blank" rel="noopener noreferrer">Fuente primaria &#8599;</a>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    return `
+      <section class="dossier" id="${dos.id}">
+        <div class="dossier-header">
+          <div class="dossier-meta">${dos.eyebrow} · ${docs.length} documentos</div>
+          <h2>${dos.title}</h2>
+          <p class="dossier-intro">${dos.intro}</p>
+        </div>
+        ${dos.extraHtml}
+        <div class="doc-grid">${cardsHtml}</div>
+      </section>
+    `;
+  }).join('');
+}
+
+// Render chronology table
+function renderChrono() {
+  const body = document.getElementById('chronoBody');
+  body.innerHTML = CHRONO_ROWS.map(row => {
+    const idx = DOCUMENTS.findIndex(d => d.id === row.docId);
+    return `
+      <tr>
+        <td class="mono" style="white-space:nowrap;font-weight:600;color:var(--accent);">${row.date}</td>
+        <td>${row.text}</td>
+        <td style="font-size:12.5px;color:var(--ink-muted);">${row.source}</td>
+        <td><button type="button" class="doc-jump-btn" data-idx="${idx}">Ver</button></td>
+      </tr>
+    `;
+  }).join('');
+}
+
+// Lightbox logic (keyboard + touch swipe)
+let currentIdx = 0;
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCounter = document.getElementById('lbCounter');
+const lbDate = document.getElementById('lbDate');
+const lbTitle = document.getElementById('lbTitle');
+const lbLook = document.getElementById('lbLook');
+const lbQuote = document.getElementById('lbQuote');
+const lbSource = document.getElementById('lbSource');
+
+function openLightbox(idx) {
+  if (idx < 0 || idx >= DOCUMENTS.length) return;
+  currentIdx = idx;
+  const doc = DOCUMENTS[idx];
+  lbImg.src = doc.img;
+  lbImg.alt = doc.title;
+  lbCounter.textContent = `${idx + 1} / ${DOCUMENTS.length}`;
+  lbDate.innerHTML = doc.date + (doc.hypothesis ? ' · [Hipótesis]' : '');
+  lbTitle.textContent = doc.title;
+  lbLook.innerHTML = `<strong>Qué mirar:</strong> ${doc.look}`;
+  if (doc.quote) {
+    lbQuote.style.display = 'block';
+    lbQuote.textContent = doc.quote;
+  } else {
+    lbQuote.style.display = 'none';
+  }
+  lbSource.innerHTML = `${doc.source} <a href="${doc.url}" target="_blank" rel="noopener noreferrer">Abrir fuente primaria &#8599;</a>`;
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  lb.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function stepLightbox(delta) {
+  const next = (currentIdx + delta + DOCUMENTS.length) % DOCUMENTS.length;
+  openLightbox(next);
+}
+
+document.addEventListener('click', e => {
+  const btn = e.target.closest('[data-idx]');
+  if (btn) {
+    openLightbox(parseInt(btn.getAttribute('data-idx'), 10));
+  }
+});
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lbPrev').addEventListener('click', () => stepLightbox(-1));
+document.getElementById('lbNext').addEventListener('click', () => stepLightbox(1));
+lb.addEventListener('click', e => {
+  if (e.target === lb || e.target === document.getElementById('lbStage')) closeLightbox();
+});
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') stepLightbox(-1);
+  if (e.key === 'ArrowRight') stepLightbox(1);
+});
+
+// Touch swipe for mobile lightbox
+let touchStartX = 0;
+let touchStartY = 0;
+const lbStage = document.getElementById('lbStage');
+lbStage.addEventListener('touchstart', e => {
+  touchStartX = e.changedTouches[0].clientX;
+  touchStartY = e.changedTouches[0].clientY;
+}, { passive: true });
+lbStage.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+    stepLightbox(dx < 0 ? 1 : -1);
+  }
+}, { passive: true });
+
+// Client-side Archival Assistant
+function norm(str) {
+  return str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function getDocIndex(id) {
+  return DOCUMENTS.findIndex(d => d.id === id);
+}
+
+function answerQuestion(rawQuery) {
+  const q = norm(rawQuery);
+  const years = (rawQuery.match(/\b(18\d{2}|19\d{2})\b/g) || []).map(Number);
+
+  // 1. Year range detection (e.g. "1903 a 1905", "entre 1936 y 1939")
+  if (years.length >= 2) {
+    const minY = Math.min(years[0], years[1]);
+    const maxY = Math.max(years[0], years[1]);
+    const matched = DOCUMENTS.filter(d => d.year >= minY && d.year <= maxY);
+    if (matched.length > 0) {
+      const items = matched.slice(0, 8).map(d => `<li><strong>${d.date}:</strong> ${d.title} (<em>${d.source}</em>).</li>`).join('');
+      const more = matched.length > 8 ? `<p>Se han encontrado ${matched.length} documentos entre ${minY} y ${maxY} (mostrando los 8 más representativos).</p>` : '';
+      return {
+        html: `<p><strong>Actividad documentada entre ${minY} y ${maxY}:</strong></p><ul>${items}</ul>${more}`,
+        docIds: matched.slice(0, 6).map(d => d.id)
+      };
+    }
+  }
+
+  // 2. Specific high-precision intents
+  if (/\b(cobraba|sueldo|salario|trefileria|riviere|pesetas|libra|tonelli|iglesias|ruvira)\b/.test(q)) {
+    return {
+      html: `<p>En <strong>mayo de 1938</strong>, Asher Huddlestone Dunn trabajaba en Barcelona como <strong>empleado de Trefilería Barcelonesa, I. O. C.</strong> (denominación colectivizada de <em>Industrias Rivière, S. A.</em>, oficinas en Ronda de Sant Pere, 58 y fábrica en Poblenou) con un salario anual de <strong>9.599,20 pesetas</strong> (<strong>184,60 ptas./semana</strong> exactas; ~£90,56/año al cambio oficial de 106 ptas./£ publicado el mismo día).</p>
+      <p>Era el extranjero mejor pagado de los cuatro documentados en la empresa, por encima de Roberto Iglesias (empleado, 7.280 ptas.), Fernando Ruvira (dependiente, 6.240 ptas.) y Liberale Tonelli (peón, 5.720 ptas.).</p>
+      <p><strong>Fuentes:</strong> <em>Gaceta de la República</em>, 22/05/1938 (pp. 992–993) y 01/07/1938 (p. 9).</p>`,
+      docIds: ['d30', 'd31', 'd32', 'd29']
+    };
+  }
+
+  if (/\b(guillermo|dunn)\b/.test(q) && !/\b(trefileria|sueldo|salario)\b/.test(q)) {
+    return {
+      html: `<p><strong>Guillermo E. Dunn</strong> (<em>G. E. Dunn</em>) fue el <strong>Director de la Sucursal Española de La Gresham</strong> (sede en Alcalá, 23, Madrid; sucursal regional en Plaça de Catalunya, 9, Barcelona) desde al menos diciembre de 1894 hasta septiembre de 1907, además de representante de <em>The Palatine</em> y <em>The Union Marine</em>.</p>
+      <p><span class="tag-hipotesis">Hipótesis</span> Al coincidir exactamente con el apellido materno de <strong>Asher Huddlestone Dunn</strong> y dirigir la misma aseguradora en la que Asher trabajó en 1903–1904, es candidato a tío o pariente materno (verificable en The London Archives, <span class="mono">GB 0074 CLC/B/144-10</span>).</p>
+      <p><strong>Fuente:</strong> <em>Gaceta de Madrid</em>, 21/07/1903 (p. 1595) y 16/06/1905 (p. 1103).</p>`,
+      docIds: ['d06', 'd02', 'd07']
+    };
+  }
+
+  if (/\b(futbol|foot ball|football|zaragoza fc|zaragoza f c|club|sheridan|sobradiel|tesorero)\b/.test(q)) {
+    return {
+      html: `<p>Asher Huddlestone fue <strong>tesorero del primer Zaragoza Foot-Ball Club</strong>, elegido en la junta fundacional del <strong>18 de noviembre de 1903</strong> (Presidente: José Navarro Marín; Vicepresidente: Hugo Sheridan Gárrat) y reelegido el <strong>17 de enero de 1904</strong> bajo la presidencia del Conde de Sobradiel.</p>
+      <p>El club se disolvió entre abril y mayo de 1904: subastó su material en <em>The Alge School</em> el 26/04/1904 y entregó el saldo de <strong>58,55 ptas.</strong> al Asilo de Santo Dominguito de Val el 10/05/1904.</p>
+      <p><strong>Fuentes:</strong> <em>Diario de Avisos de Zaragoza</em> (19/11/1903, p. 1), <em>El Progreso</em> (19/11/1903, p. 2) y <em>Diario de Zaragoza</em> (19/01/1904, p. 2).</p>`,
+      docIds: ['d18', 'd19', 'd20']
+    };
+  }
+
+  if (/\b(vivia|domicilio|direccion|calle|casa|despacho|alfonso|lacarelle)\b/.test(q)) {
+    return {
+      html: `<p><strong>En Zaragoza (1903–1904):</strong> Su despacho y domicilio confirmado estaba en <strong>calle Alfonso I, 19, 2.º</strong> (anuncios de <em>La Gresham</em> en <em>Heraldo de Aragón</em> del 27/08/1903 al 25/02/1904). En el mismo edificio trabajaban el dentista francés <strong>Mr. Lacarelle</strong> (piso principal) y el estudio fotográfico <em>PHOTOS</em> (entresuelo).</p>
+      <p><strong>En Barcelona (1905–1952):</strong> No consta publicada en fuentes abiertas su calle exacta; están documentados su vinculación laboral con <strong>Plaça de Catalunya, 9</strong> (<em>La Gresham</em>), <strong>Ronda de Sant Pere, 58 / Poblenou</strong> (<em>Trefilería Barcelonesa</em>) y la parroquia de los <strong>Josepets (Plaça Lesseps)</strong> donde se casó su hija Clara en abril de 1929.</p>`,
+      docIds: ['d05', 'd08', 'd25', 'd26']
+    };
+  }
+
+  if (/\b(murio|murieron|fallecio|fallecimiento|defuncion|clara mengual|lloret|juan enrique|sufragio|misa)\b/.test(q)) {
+    return {
+      html: `<p>Las fechas de defunción están acotadas mediante el <em>Full Parroquial de Lloret de Mar</em>:</p>
+      <ul>
+        <li><strong>Clara Mengual:</strong> Ya había fallecido el <strong>16 de agosto de 1942</strong> (misa «pro Clara Mengual» el 18/08/1942, reiterada en 1946, 1950, 1954 y 1959).</li>
+        <li><strong>Asher Huddlestone Dunn:</strong> Vivo en Barcelona el <strong>22 de mayo de 1938</strong> y ya difunto el <strong>26 de octubre de 1952</strong> (misa del 01/11/1952 «pro Asher Hddletone»; reiterada en agosto de 1959). <span class="tag-hipotesis">Hipótesis</span> Al no figurar en los sufragios de 1942, 1946 ni 06/08/1950, el periodo prioritario para buscar su partida en el Registro Civil de Barcelona es agosto de 1950 – octubre de 1952.</li>
+        <li><strong>Juan-Enrique Huddlestone:</strong> Citado como difunto junto a Clara Mengual el <strong>2 y 9 de junio de 1957</strong> (<span class="tag-hipotesis">Hipótesis</span> posible hijo varón fallecido antes de junio de 1957).</li>
+      </ul>`,
+      docIds: ['d34', 'd35', 'd36', 'd37', 'd38']
+    };
+  }
+
+  if (/\b(consul|viceconsul|consulado|foreign office|exequatur|kew|miret|alcalde|sello)\b/.test(q)) {
+    return {
+      html: `<p>Asher Huddlestone fue nombrado <strong>primer Vicecónsul británico (no remunerado) en Zaragoza</strong>, dentro del <strong>Distrito Consular de Barcelona</strong> (bajo el Cónsul General J. F. Roberts), del <strong>6 de julio de 1903 al 1 de noviembre de 1904</strong> (dimisión). Recibió la autorización oficial española en la <em>Gaceta de Madrid</em> el <strong>29 de marzo de 1904</strong> (p. 1268).</p>
+      <p>Su sucesor fue <strong>Enrique Miret</strong> (10/12/1904). Asher siguió figurando como oficial retirado en <em>The Foreign Office List</em> hasta 1928 sin segundos nombramientos. En The National Archives (Kew) se conservan los legajos <span class="mono">FO 637/46</span> (correspondencia 1903–1904) y <span class="mono">FO 365/229</span> (sello del Viceconsulado).</p>`,
+      docIds: ['d10', 'd11', 'd12', 'd13', 'd16', 'd17']
+    };
+  }
+
+  if (/\b(carmen|badalona|profesora|ingles|angles|diploma|fontilles|1964|1980|medalla)\b/.test(q)) {
+    return {
+      html: `<p><strong>Carmen Huddlestone Mengual</strong> (~1893/1894 – Barcelona, 09/11/1980) ejerció más de 40 años como <strong>profesora de inglés</strong>:</p>
+      <ul>
+        <li><strong>1923–1924:</strong> «Miss Huddlestone» en la <em>Escola Municipal d'Arts i Oficis de Badalona</em> (c/ Reial, 145).</li>
+        <li><strong>1935 y 1940–1941:</strong> Confirmada como profesora de la <em>Escuela Elemental de Trabajo de Badalona</em> (<em>Gaceta de Madrid</em>, 09/08/1935; Arxiu Diputació de Barcelona).</li>
+        <li><strong>1964:</strong> Declarada apta en inglés para el Diploma de Enseñanza Media (<em>BOE</em>, 26/03/1964 y 23/05/1964).</li>
+        <li><strong>1980:</strong> Fallecida el 09/11/1980 a los 86 años; su esquela en <em>La Vanguardia</em> (11/11/1980, p. 36) consigna la Medalla de Plata del Mérito al Trabajo.</li>
+      </ul>`,
+      docIds: ['d39', 'd40', 'd41', 'd42', 'd43']
+    };
+  }
+
+  if (/\b(boda|clarita|viala|josepets|lesseps|1929|comerciante)\b/.test(q)) {
+    return {
+      html: `<p>En <strong>abril de 1929</strong> se celebró en la <strong>iglesia parroquial de los Josepets (Plaça Lesseps, Barcelona)</strong> la boda de su hija <strong>Clara («Clarita») Huddlestone</strong> con <strong>Juan de Viala y Grau</strong> (hijo del secretario del Juzgado Municipal de Badalona).</p>
+      <p>La crónica de <em>El Día Gráfico</em> (07/04/1929, p. 36) describe a Asher como <strong>«el acomodado comerciante del mismo nombre, residente en la capital»</strong>.</p>`,
+      docIds: ['d28', 'd26', 'd27']
+    };
+  }
+
+  if (/\b(tiro|banquete|14 de julio|frances|utard|republica|madame|premio|social)\b/.test(q)) {
+    return {
+      html: `<p>En el verano de 1904 la prensa de Zaragoza recoge tres crónicas destacadas:</p>
+      <ul>
+        <li><strong>3 de julio de 1904:</strong> 2.º premio (entre 35 socios) en el certamen mensual del <em>Tiro Nacional</em> (<em>Diario de Zaragoza</em>, 04/07/1904).</li>
+        <li><strong>14 de julio de 1904:</strong> Puesto de honor a la izquierda del cónsul francés M. Utard en el banquete del <em>Hotel del Universo</em> («Sir Huddlestone, representante de La Gresham»), donde brindó por la República española (<em>El Progreso</em>, 15/07/1904).</li>
+        <li><strong>27 de septiembre de 1904:</strong> Nota del regreso a Zaragoza de «Madame Huddlestone» (<em>Heraldo de Aragón</em>).</li>
+      </ul>`,
+      docIds: ['d21', 'd22', 'd23']
+    };
+  }
+
+  if (/\b(gresham|union suiza|llegada|cuando llego|seguros|lubat|catalunya|cataluna)\b/.test(q)) {
+    return {
+      html: `<p>La llegada o nombramiento de Asher en Zaragoza queda acotada exactamente entre el <strong>19 y el 26 de marzo de 1903</strong>: el anuncio de <em>La Gresham</em> del 19/03 aún no tenía inspector local y el del 26/03 incorpora por primera vez a «Mr. Asher Huddlestone».</p>
+      <p>En julio de 1903 sumó la delegación de <strong>La Unión Suiza</strong> (<em>Seguro de cristales</em>, inscrita en <em>Gaceta de Madrid</em> el 10/07/1909). La dirección regional de <em>La Gresham</em> estaba en <strong>Plaça de Catalunya, 9 (Barcelona)</strong>.</p>`,
+      docIds: ['d01', 'd02', 'd04', 'd07', 'd25']
+    };
+  }
+
+  // 3. Single year filter
+  if (years.length === 1) {
+    const y = years[0];
+    const matched = DOCUMENTS.filter(d => d.year === y);
+    if (matched.length > 0) {
+      const items = matched.map(d => `<li><strong>${d.date}:</strong> ${d.title} (<em>${d.source}</em>).</li>`).join('');
+      return {
+        html: `<p><strong>Documentos encontrados para el año ${y}:</strong></p><ul>${items}</ul>`,
+        docIds: matched.slice(0, 6).map(d => d.id)
+      };
+    }
+  }
+
+  // 4. Fallback weighted keyword search across all documents
+  const stop = new Set(['que', 'como', 'donde', 'cuando', 'quien', 'era', 'fue', 'hizo', 'esta', 'estan', 'sobre', 'para', 'con', 'los', 'las', 'del', 'una', 'por', 'asher', 'huddlestone', 'articulo', 'documento', 'encuentro']);
+  const tokens = q.split(' ').filter(t => t.length >= 3 && !stop.has(t));
+  if (tokens.length > 0) {
+    const scored = DOCUMENTS.map(doc => {
+      const hay = norm(`${doc.title} ${doc.source} ${doc.look} ${doc.quote} ${doc.keywords} ${doc.date}`);
+      let score = 0;
+      tokens.forEach(t => { if (hay.includes(t)) score += 1; });
+      return { doc, score };
+    }).filter(x => x.score > 0).sort((a, b) => b.score - a.score);
+
+    if (scored.length > 0) {
+      const top = scored.slice(0, 5).map(x => x.doc);
+      const items = top.map(d => `<li><strong>${d.date}:</strong> ${d.title} — ${d.look} (<em>${d.source}</em>).</li>`).join('');
+      return {
+        html: `<p><strong>Coincidencias en el archivo para «${rawQuery}»:</strong></p><ul>${items}</ul>`,
+        docIds: top.map(d => d.id)
+      };
+    }
+  }
+
+  return {
+    html: `<p>No se encontraron registros exactos para esa consulta. Prueba con un año o rango (ej. <em>1903 a 1905</em>, <em>1938</em>, <em>1952</em>) o un tema concreto: <em>Zaragoza F.C.</em>, <em>Trefilería Barcelonesa</em>, <em>La Gresham</em>, <em>Guillermo E. Dunn</em>, <em>Vicecónsul</em>, <em>Clara Mengual</em> o <em>Carmen</em>.</p>`,
+    docIds: []
+  };
+}
+
+function appendMessage(type, html, docIds = []) {
+  const log = document.getElementById('chatLog');
+  const div = document.createElement('div');
+  div.className = `msg ${type === 'user' ? 'msg-user' : 'msg-bot'}`;
+  div.innerHTML = html;
+
+  if (docIds.length > 0) {
+    const linksWrap = document.createElement('div');
+    linksWrap.className = 'chat-doc-links';
+    docIds.forEach(id => {
+      const idx = getDocIndex(id);
+      if (idx === -1) return;
+      const doc = DOCUMENTS[idx];
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'doc-jump-btn';
+      btn.setAttribute('data-idx', idx);
+      btn.textContent = `Ver captura: ${doc.date} — ${doc.title.slice(0, 38)}${doc.title.length > 38 ? '…' : ''}`;
+      linksWrap.appendChild(btn);
+    });
+    div.appendChild(linksWrap);
+  }
+
+  log.appendChild(div);
+  log.scrollTop = log.scrollHeight;
+}
+
+function handleQuery(text) {
+  const trimmed = text.trim();
+  if (!trimmed) return;
+  appendMessage('user', trimmed.replace(/</g, '&lt;'));
+  const res = answerQuestion(trimmed);
+  appendMessage('bot', res.html, res.docIds);
+}
+
+document.getElementById('chatForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const input = document.getElementById('chatInput');
+  handleQuery(input.value);
+  input.value = '';
+});
+
+document.querySelectorAll('.quick-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    handleQuery(btn.getAttribute('data-q'));
+  });
+});
+
+// Initialize page
+renderDossiers();
+renderChrono();
+</script>
+</body>
+</html>
